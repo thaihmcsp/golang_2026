@@ -1,0 +1,4 @@
+username,email,password,role
+alice,alice@example.com,password123,member
+bob,bob@example.com,password123,manager
+charlie,charlie@example.com,password123,member

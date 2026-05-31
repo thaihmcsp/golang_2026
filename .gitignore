@@ -1,0 +1,62 @@
+# Go build output
+bin/
+dist/
+build/
+out/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependencies / vendoring
+vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Docker / local data
+docker-data/
+postgres_data/
+redis_data/
+rabbitmq_data/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded/import test files
+uploads/
+*.csv.tmp
+
+setup_project.sh
+
+docs/*
